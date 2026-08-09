@@ -1,4 +1,4 @@
-if(window.opener == null){
+if(window.opener === null){
     document.querySelector("#close").textContent = "Ctrl + W";
 }
 else{
@@ -6,7 +6,7 @@ else{
 }
 let closeLink = document.querySelector("#close");
 closeLink.onclick = () => {
-    if(window.opener == null){
+    if(window.opener === null){
         alert("Kindly use Ctrl + W to close the tab.");
     }
     else{
